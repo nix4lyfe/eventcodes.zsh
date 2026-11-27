@@ -1,5 +1,5 @@
 #!/bin/zsh
-dir=$HOME/Library/CloudStorage/OneDrive-Comerica/Documents/Eventcodes
+dir=$HOME/Documents/Eventcodes
 autoload colors; colors
 echo $fg[white]"What is the Event Code?"$reset_color
 read ec
